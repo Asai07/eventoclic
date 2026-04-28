@@ -1,0 +1,1362 @@
+
+
+
+
+Evento Clic
+
+
+
+Estructura de Sitio Web — Guía Estratégica Completa
+
+
+
+Arquitectura UX · Copywriting de Conversión · Jerarquía de Información
+
+
+
+
+
+
+
+
+
+Contexto estratégico
+
+
+
+Este documento define la estructura completa del nuevo sitio web de Evento Clic. Cada sección está diseñada con base en el análisis de ventas 2023–2026, el estudio de competencia y la arquitectura de productos definida. El objetivo central es que cualquier visitante entienda en menos de 5 segundos qué vende Evento Clic, para quién es y por qué vale más que una invitación digital genérica.
+
+
+
+Posicionamiento central:
+
+
+
+"Evento Clic es el sistema que te dice exactamente quién vendrá a tu evento — y controla quién entra el día del evento."
+
+
+
+Arquitectura de navegación:
+
+Menú principal
+
+Apunta a
+
+Objetivo
+
+Cómo funciona
+
+Sección S4 / S5
+
+Reducir fricción técnica
+
+Paquetes
+
+Sección S6
+
+Facilitar decisión de compra
+
+Invitaciones (demos)
+
+Galería de modelos
+
+Mostrar calidad visual
+
+WhatsApp
+
+wa.link directo
+
+Activar conversación inmediata
+
+
+
+
+
+
+
+
+
+Flujo de secciones — visión general
+
+
+
+La narrativa sigue una progresión emocional y lógica: el visitante pasa del reconocimiento del problema → la solución → la prueba → la decisión. Cada sección tiene una sola función. No hay secciones decorativas.
+
+#
+
+Sección
+
+Función en la narrativa
+
+Emoción del usuario
+
+S1
+
+Hero
+
+Posicionar el sistema en 5 segundos
+
+¿Esto es para mí?
+
+S2
+
+Prueba social rápida
+
+Credibilidad inmediata antes del problema
+
+¿Puedo confiar?
+
+S3
+
+El problema
+
+Hacer que el dolor sea tangible
+
+Eso me pasa a mí
+
+S4
+
+La solución — sistema
+
+Explicar el mecanismo central
+
+¿Cómo funciona?
+
+S5
+
+El día del evento (QR)
+
+El momento emocional más fuerte
+
+Eso es lo que quiero
+
+S6
+
+Cómo funciona (3 pasos)
+
+Reducir miedo a la complejidad
+
+Parece fácil
+
+S7
+
+Decisión de compra
+
+¿Ya tienes invitación?
+
+¿Cuál es para mí?
+
+S8
+
+Los 4 paquetes
+
+Presentar con lógica de decisión
+
+Este es el mío
+
+S9
+
+Prueba social profunda
+
+Testimonios del sistema, no del diseño
+
+Funciona de verdad
+
+S10
+
+Preguntas frecuentes
+
+Resolver objeciones finales
+
+Ya no tengo dudas
+
+S11
+
+CTA final
+
+Activar la conversación
+
+Quiero empezar
+
+
+
+
+
+
+
+
+
+  S1    Hero — Primera pantalla
+
+
+
+
+
+
+
+
+
+TÍTULO
+
+
+
+El sistema que organiza a tus invitados y controla quién entra a tu evento.
+
+SUBTÍTULO
+
+
+
+Confirmaciones, códigos únicos y acceso con QR. Todo en un solo panel — sin revisar WhatsApp.
+
+MENSAJE CLAVE
+
+
+
+El usuario debe entender inmediatamente que esto no es una invitación bonita. Es un sistema que resuelve el problema de no saber quién vendrá.
+
+CTA
+
+
+
+Organizar mis invitados →
+
+ELEMENTOS VISUALES
+
+
+
+Video corto en loop (8–12 seg) mostrando el dashboard del Centro de Control en uso real. En mobile: imagen estática del panel con datos reales. Abajo del CTA: 3 íconos pequeños — QR / WhatsApp / Excel — con etiquetas de 2 palabras. Etiqueta tipo pastilla: 'IDEAL PARA BODAS · XV AÑOS · EVENTOS ESPECIALES'.
+
+OBJECIÓN QUE RESUELVE
+
+
+
+¿Qué es esto exactamente? ¿Es solo una invitación digital?
+
+
+
+NOTAS DE DISEÑO
+
+
+
+El video/imagen debe mostrar el dashboard real con datos reales — no un mockup vacío. El headline debe ser de máximo 12 palabras. El CTA secundario 'Ver cómo funciona' debe scrollear a S4, no a otra página.
+
+
+
+  S2    Prueba social rápida — Barra de confianza
+
+
+
+
+
+
+
+
+
+TÍTULO
+
+
+
++ 620 eventos organizados. + 80,000 invitados confirmados.
+
+SUBTÍTULO
+
+
+
+Bodas · XV años · Bautizos · Graduaciones en todo México
+
+MENSAJE CLAVE
+
+
+
+Ya lo usaron. Ya funcionó. No estás siendo el primero.
+
+CTA
+
+
+
+— (no hay CTA en esta sección, es pasiva)
+
+ELEMENTOS VISUALES
+
+
+
+Barra horizontal con 3–4 métricas en números grandes: '+ 620 eventos', '+ 80K invitados confirmados', '48 h de entrega Esencial', '520+ clientes satisfechos'. En mobile: carrusel de 2 en 2. Fondo ligeramente diferenciado (gris muy suave) para separarlo visualmente del hero.
+
+OBJECIÓN QUE RESUELVE
+
+
+
+¿Quiénes son? ¿Tienen experiencia? ¿Puedo confiar en entregarles mi lista de invitados?
+
+
+
+NOTAS DE DISEÑO
+
+
+
+Los números deben ser reales y actualizados. Priorizar 'eventos organizados' sobre 'invitaciones entregadas' — el primero comunica sistema, el segundo invitación. Si hay presencia en Bodas.com.mx, incluir logo o rating.
+
+
+
+  S3    El problema — El dolor tangible
+
+
+
+
+
+
+
+
+
+TÍTULO
+
+
+
+Invitar es fácil. Saber quién realmente vendrá... no tanto.
+
+SUBTÍTULO
+
+
+
+Cuando las confirmaciones llegan tarde — o no llegan — todo tu evento se vuelve incierto.
+
+MENSAJE CLAVE
+
+
+
+El usuario debe pensar 'eso exactamente me pasa a mí' y sentir que alguien finalmente entiende el problema.
+
+CTA
+
+
+
+Organizar mis invitados →
+
+ELEMENTOS VISUALES
+
+
+
+Lista visual de 4 consecuencias del problema (no bullets de texto plano — usar íconos pequeños o números grandes): '¿Cuántos platillos preparar?' / 'Invitados no contemplados aparecen' / 'Ajustes de logística de último momento' / '¿Cuántos realmente confirmarán?'. Rematar con un bloque destacado con fondo oscuro: '¿Cuántas personas asistirán realmente a tu evento?' Imagen lateral: foto de anfitriona revisando su celular con cara de preocupación.
+
+OBJECIÓN QUE RESUELVE
+
+
+
+¿De verdad es tan difícil? Yo puedo manejarlo con WhatsApp.
+
+
+
+NOTAS DE DISEÑO
+
+
+
+Esta sección NO debe tener solución todavía. El error común es resolver el problema en la misma sección. El dolor debe durar al menos hasta S4. El bloque destacado al final es la pregunta más poderosa — darle peso visual máximo.
+
+
+
+  S4    La solución — El sistema
+
+
+
+
+
+
+
+
+
+TÍTULO
+
+
+
+El Centro de Control que te dice exactamente qué está pasando con tus invitados.
+
+SUBTÍTULO
+
+
+
+Códigos únicos, confirmaciones automáticas y acceso con QR. Todo actualizado en tiempo real.
+
+MENSAJE CLAVE
+
+
+
+El usuario entiende por primera vez qué es concretamente el producto: no una invitación bonita, sino un sistema con panel de control.
+
+CTA
+
+
+
+Ver cómo funciona →
+
+ELEMENTOS VISUALES
+
+
+
+4 tarjetas horizontales en scroll (desktop) o acordeón (mobile): 1) Código único por invitado — captura del panel de 'Mis Códigos'. 2) Pases limitados — captura del formulario de confirmación del invitado. 3) Confirmación validada — captura del dashboard con métricas. 4) Acceso QR el día del evento — captura del modo recepción en uso. Cada tarjeta tiene screenshot real del sistema, no ilustración.
+
+OBJECIÓN QUE RESUELVE
+
+
+
+¿Cómo funciona exactamente? ¿Mis invitados necesitan descargar algo?
+
+
+
+NOTAS DE DISEÑO
+
+
+
+Las capturas de pantalla deben ser del sistema real con datos reales (no Lorem Ipsum). Esta sección es donde más tiempo pasan los usuarios indecisos — cada screenshot debe tener una etiqueta de 3–5 palabras que explique qué se está viendo.
+
+
+
+  S5    El día del evento — Recepción QR
+
+
+
+
+
+
+
+
+
+TÍTULO
+
+
+
+Un gran evento también comienza con una gran bienvenida.
+
+SUBTÍTULO
+
+
+
+El día de tu evento, cada invitado presenta su ticket con QR. Tú validas el acceso en segundos. Solo entran quienes tú invitaste.
+
+MENSAJE CLAVE
+
+
+
+El usuario visualiza el día de su evento corriendo perfectamente. La sensación de control y tranquilidad es el beneficio emocional más poderoso.
+
+CTA
+
+
+
+Organizar mis invitados →
+
+ELEMENTOS VISUALES
+
+
+
+Foto de ambiente de evento elegante (boda o XV años) con overlay del mockup del ticket QR en primer plano. Los 3 pasos del día: 1) Ticket digital con QR en el celular del invitado. 2) Escaneo en la entrada (foto real). 3) Check-in validado — nombre y mesa en pantalla. Fondo oscuro o imagen de evento con gradiente para dar contraste.
+
+OBJECIÓN QUE RESUELVE
+
+
+
+¿Funciona realmente el día del evento? ¿Y si hay problemas técnicos?
+
+
+
+NOTAS DE DISEÑO
+
+
+
+Esta sección debe aparecer ANTES de los precios, no después. Es el momento de mayor deseo — si el usuario la ve justo antes de la tabla de precios, el precio parece justificado. El error de la web actual es mostrar precios antes de este momento.
+
+
+
+  S6    Cómo funciona — 3 pasos
+
+
+
+
+
+
+
+
+
+TÍTULO
+
+
+
+Organizar tus invitados es más fácil de lo que imaginas.
+
+SUBTÍTULO
+
+
+
+Tres pasos. Desde que cargas tu lista hasta que escaneas el último QR.
+
+MENSAJE CLAVE
+
+
+
+El usuario piensa: 'Esto lo puedo hacer. No necesito ser técnico para usarlo.'
+
+CTA
+
+
+
+Empezar ahora →
+
+ELEMENTOS VISUALES
+
+
+
+3 bloques numerados grandes con ícono, título y 2 líneas de descripción: 1 — Importa tu lista (Excel o manual). 2 — Envía tu invitación por WhatsApp. 3 — Ve las confirmaciones en tiempo real. Cada bloque tiene un micro-screenshot del paso correspondiente. En desktop: horizontal. En mobile: vertical con línea conectora entre pasos.
+
+OBJECIÓN QUE RESUELVE
+
+
+
+¿Es complicado de usar? ¿Mis invitados adultos mayores van a poder confirmar?
+
+
+
+NOTAS DE DISEÑO
+
+
+
+Añadir una nota debajo de los 3 pasos: 'Tus invitados no necesitan descargar ninguna aplicación. Confirman desde su WhatsApp o desde un link — como si fuera un mensaje normal.' Esto resuelve directamente la objeción del adulto mayor que aparece constantemente en ventas.
+
+
+
+
+
+
+
+
+
+S7 — Punto de decisión: bifurcación de paquetes
+
+
+
+Esta es la sección más estratégica del sitio. Reemplaza la tabla de precios tradicional con una pregunta de decisión que segmenta al cliente antes de mostrar los planes.
+
+
+
+Objetivo:
+
+
+
+Dirigir a cada tipo de cliente al plan correcto sin que tenga que leer todos los bullets de todos los planes.
+
+
+
+Título:
+
+
+
+"Elige según lo que necesitas"
+
+
+
+Mecanismo visual:
+
+
+
+Dos tarjetas grandes, como botones seleccionables. El usuario hace clic en una y el sistema filtra los planes mostrados en S8.
+
+Opción A
+
+
+
+"Ya tengo invitación. Solo necesito organizar mis invitados."
+
+Muestra: Esencial · Control QR
+
+Opción B
+
+
+
+"Quiero invitación digital + organización de invitados."
+
+Muestra: Esencial · Premium · Elite
+
+
+
+Objeción que resuelve:
+
+
+
+"No entiendo la diferencia entre paquetes. ¿Cuál es el mío?"
+
+
+
+Nota de implementación:
+
+
+
+Si no es posible implementar filtrado interactivo (JS), la alternativa es mostrar los 4 planes con un separador visual claro entre los dos grupos: una línea con la etiqueta 'SIN INVITACIÓN' y otra con 'CON INVITACIÓN'. El efecto es menos elegante pero resuelve la misma confusión.
+
+
+
+
+
+
+
+
+
+S8 — Los 4 paquetes
+
+
+
+Presentados después de la bifurcación. Cada plan tiene su propia tarjeta con identidad visual diferenciada por color. El orden de presentación es por motivación, no por precio.
+
+
+
+Nota crítica de naming:
+
+
+
+Los nombres de los planes deben comunicar su función, no su nivel. Un cliente nuevo no sabe qué significa 'Elite' vs 'Premium'. El nombre ideal está en el diferenciador central de cada plan.
+
+
+
+
+
+
+
+Esencial
+
+
+
+$899 MXN  |  Lanzamiento $699
+
+
+
+Invitación digital + confirmaciones con códigos. Lista en 48 horas.
+
+
+
+Para quién:
+
+
+
+Quien quiere una invitación digital completa con confirmaciones ordenadas. Sin necesidad de sistema avanzado. Ideal para eventos más íntimos o quien tiene presupuesto ajustado.
+
+
+
+Incluye:
+
+
+
+
+
+Invitación digital de catálogo personalizada
+
+
+
+
+
+Hasta 6 fotografías
+
+
+
+
+
+4 secciones a elegir (regalos, vestimenta, padres, padrinos)
+
+
+
+
+
+Contador regresivo
+
+
+
+
+
+Confirmación con códigos por grupos (hasta 6 códigos)
+
+
+
+
+
+Entrega en 48 horas hábiles
+
+
+
+No incluye:
+
+
+
+
+
+Centro de Control con dashboard
+
+
+
+
+
+Recordatorios automáticos
+
+
+
+
+
+Tickets QR digitales
+
+
+
+
+
+Modo recepción el día del evento
+
+
+
+CTA: Quiero mi Esencial →
+
+
+
+
+
+
+
+Control QR
+
+
+
+$1,099 MXN  |  Lanzamiento $899
+
+
+
+Ya tienes invitación. Ahora controla quién entra a tu evento.
+
+
+
+Para quién:
+
+
+
+Quien ya tiene invitación (física, de otro proveedor o digital) pero necesita saber exactamente quién confirma, quién no, y controlar el acceso el día del evento con QR.
+
+
+
+Incluye:
+
+
+
+
+
+Formulario de confirmación personalizado (sin invitación de diseño)
+
+
+
+
+
+Códigos únicos ilimitados por familia o invitado
+
+
+
+
+
+Pases estrictamente limitados por código
+
+
+
+
+
+Boletos digitales con QR automáticos al confirmar
+
+
+
+
+
+Centro de Control completo: confirmados, pendientes, menús, mesas
+
+
+
+
+
+Recordatorios automáticos por WhatsApp
+
+
+
+
+
+Modo recepción con escaneo QR el día del evento
+
+
+
+
+
+Exportación a Excel
+
+
+
+No incluye:
+
+
+
+
+
+Invitación digital de diseño
+
+
+
+CTA: Quiero Control QR →
+
+
+
+
+
+
+
+Premium  ★ El más vendido
+
+
+
+$1,599 MXN  |  Lanzamiento $1,299
+
+
+
+Invitación elegante + confirmaciones organizadas. Todo en un solo lugar.
+
+
+
+Para quién:
+
+
+
+Quien quiere invitación digital y sistema de confirmaciones sin hablar con dos proveedores. No necesita control máximo de acceso — necesita conveniencia integrada.
+
+
+
+Incluye:
+
+
+
+
+
+Invitación digital de catálogo personalizada (colores, textos, fotografías)
+
+
+
+
+
+Hasta 10 fotografías + galería
+
+
+
+
+
+Todas las secciones disponibles (itinerario, regalos, hospedaje, etc.)
+
+
+
+
+
+Confirmación integrada en la invitación con hasta 15 códigos por grupos
+
+
+
+
+
+Centro de Control: confirmados, pendientes, declinados, exportación Excel
+
+
+
+
+
+Modo recepción básico (check-in manual el día del evento)
+
+
+
+
+
+Entrega en 3 días hábiles
+
+
+
+No incluye:
+
+
+
+
+
+Tickets QR automáticos
+
+
+
+
+
+Recordatorios automáticos
+
+
+
+
+
+Códigos únicos por invitado (solo grupos)
+
+
+
+
+
+Escaneo QR en recepción
+
+
+
+CTA: Quiero mi Premium →
+
+
+
+
+
+
+
+Elite  💎
+
+
+
+$2,799 MXN  |  Sin descuento
+
+
+
+Diseño exclusivo para tu evento + control total de principio a fin.
+
+
+
+Para quién:
+
+
+
+Bodas o XV años con presupuesto $150K+. Quien no quiere comprometer en diseño ni en control. Quiere la experiencia completa con soporte VIP.
+
+
+
+Incluye:
+
+
+
+
+
+Invitación diseñada exclusivamente para tu evento (no catálogo)
+
+
+
+
+
+Códigos únicos ilimitados por familia o invitado
+
+
+
+
+
+Boletos digitales con QR automáticos
+
+
+
+
+
+Centro de Control completo + estadísticas en tiempo real
+
+
+
+
+
+Recordatorios automáticos + comunicación directa con confirmados
+
+
+
+
+
+Modo recepción con escaneo QR el día del evento
+
+
+
+
+
+Exportación avanzada (mesas, menús, invitados por nombre)
+
+
+
+
+
+Soporte VIP directo durante todo el proceso
+
+
+
+
+
+Disponibilidad el día del evento para soporte en tiempo real
+
+
+
+
+
+Dominio personalizado opcional (tunombre.eventoclic.com)
+
+
+
+
+
+Entrega en 7–8 días hábiles
+
+
+
+CTA: Quiero mi Elite — Agendar llamada →
+
+
+
+Nota sobre Elite:
+
+
+
+El CTA de Elite debe llevar a una llamada o videollamada de 15 minutos, no a un formulario de pago directo. Este es el único plan que requiere proceso de venta en dos pasos. El botón puede decir 'Agendar llamada gratuita →' y conectar con Calendly o WhatsApp con mensaje predeterminado.
+
+
+
+
+
+
+
+
+
+  S9    Prueba social profunda — Testimonios del sistema
+
+
+
+
+
+
+
+
+
+TÍTULO
+
+
+
++ 620 eventos organizados. Estas son algunas de sus historias.
+
+SUBTÍTULO
+
+
+
+Lo que dicen quienes ya organizaron su evento con Evento Clic.
+
+MENSAJE CLAVE
+
+
+
+Los testimonios no son sobre diseño bonito. Son sobre control, tranquilidad y el día del evento.
+
+CTA
+
+
+
+Ver más testimonios →
+
+ELEMENTOS VISUALES
+
+
+
+3 testimonios con foto real, nombre, tipo de evento y año. Cada testimonio debe mencionar un resultado específico del sistema, no solo el diseño. Formato tarjeta: foto circular, nombre, 'Boda 2025', quote de 2–3 líneas. Testimonios sugeridos a conseguir: uno sobre confirmaciones ('finalmente supe exactamente cuántos platillos pedir'), uno sobre el día del evento ('nadie entró sin su QR'), uno sobre facilidad de uso ('hasta mi suegra de 72 años confirmó sola'). Debajo de los 3 testimonios: barra con rating y número: 4.9/5 basado en X reseñas — con logo de Bodas.com.mx si aplica.
+
+OBJECIÓN QUE RESUELVE
+
+
+
+¿Realmente funciona? ¿Cómo lo usaron personas como yo?
+
+
+
+NOTAS DE DISEÑO
+
+
+
+CRÍTICO: No usar testimonios genéricos sobre diseño. Si no tienes los testimonios correctos todavía, conseguirlos esta semana es prioridad antes del relanzamiento. Un testimonio específico sobre el sistema vale 10 veces más que uno sobre 'qué bonita invitación'.
+
+
+
+  S10    Preguntas frecuentes — Objeciones finales
+
+
+
+
+
+
+
+
+
+TÍTULO
+
+
+
+¿Tienes dudas? Aquí las resolvemos.
+
+SUBTÍTULO
+
+
+
+Las preguntas más comunes de quienes están organizando su evento.
+
+MENSAJE CLAVE
+
+
+
+El usuario no tiene dudas pendientes que le impidan tomar acción.
+
+CTA
+
+
+
+¿Tienes otra duda? Escríbenos →
+
+ELEMENTOS VISUALES
+
+
+
+Acordeón de 7–8 preguntas. Las 3 más importantes deben estar abiertas por defecto (no colapsadas). Orden sugerido por frecuencia e impacto: 1) ¿Mis invitados necesitan descargar alguna aplicación? 2) ¿Los adultos mayores van a poder confirmar? 3) ¿Cuál es la diferencia entre los paquetes? 4) ¿Cómo funciona el QR el día del evento? 5) ¿Puedo cambiar algo después de contratar? 6) ¿Puedo subir mi lista desde Excel? 7) ¿Qué pasa si cambio la fecha del evento? 8) ¿Mis datos y los de mis invitados están seguros?
+
+OBJECIÓN QUE RESUELVE
+
+
+
+¿Es complicado? ¿Mis suegros van a poder usarlo? ¿Y si algo cambia?
+
+
+
+NOTAS DE DISEÑO
+
+
+
+Las preguntas 1 y 2 (app / adultos mayores) son las que más aparecen en conversaciones de venta según la Radiografía. Resolverlas aquí elimina una barrera importante antes de que el cliente llegue a WhatsApp con duda en lugar de intención de compra.
+
+
+
+  S11    CTA Final — Activar la conversación
+
+
+
+
+
+
+
+
+
+TÍTULO
+
+
+
+¿Listo para organizar tu evento sin estrés?
+
+SUBTÍTULO
+
+
+
+Cuéntanos sobre tu evento y te ayudamos a elegir el plan ideal en menos de 5 minutos.
+
+MENSAJE CLAVE
+
+
+
+El usuario tiene una acción clara y simple. No hay fricción. El siguiente paso es natural.
+
+CTA
+
+
+
+Organizar mis invitados → (WhatsApp directo)
+
+ELEMENTOS VISUALES
+
+
+
+Fondo con color de marca (naranja muy suave o imagen de evento). CTA principal grande: 'Organizar mis invitados →' (WhatsApp). CTA secundario: 'Ver los paquetes' (scroll a S8). Abajo del CTA: 3 íconos de garantía — 'Sin contratos', 'Soporte por WhatsApp', 'Cambios sin costo'. En mobile: el CTA de WhatsApp debe ser sticky (fijo en la parte inferior de la pantalla) desde S3 en adelante.
+
+OBJECIÓN QUE RESUELVE
+
+
+
+¿Por dónde empiezo? ¿A quién le escribo?
+
+
+
+NOTAS DE DISEÑO
+
+
+
+El mensaje predeterminado de WhatsApp debe estar preescrito: '¡Hola! Quiero organizar mis invitados para [tipo de evento]. ¿Pueden ayudarme a elegir el paquete ideal?' Esto evita que el cliente llegue con un mensaje vacío y reduce el tiempo de respuesta del equipo.
+
+
+
+
+
+
+
+
+
+Sección adicional recomendada: Galería de invitaciones
+
+
+
+No está en el flujo principal de conversión, pero es necesaria como destino del menú de navegación. Los clientes que ya decidieron comprar Esencial, Premium o Elite quieren ver modelos antes de confirmar.
+
+
+
+Ubicación:
+
+
+
+Página separada accesible desde el menú, NO en el flujo principal del homepage. El homepage vende el sistema. La galería muestra el diseño para quien ya fue convencido.
+
+
+
+Estructura sugerida:
+
+
+
+
+
+Filtros por tipo de evento: Boda / XV años / Bautizo / Otro
+
+
+
+
+
+Cada tarjeta: preview de la invitación + etiqueta del plan compatible + botón 'Ver demo'
+
+
+
+
+
+Botón flotante: 'Este diseño me gusta — cotizar →' que lleva a WhatsApp con el modelo en el mensaje
+
+
+
+
+
+
+
+
+
+Checklist de implementación — por orden de impacto
+
+
+
+Los cambios están ordenados por impacto en conversión, no por facilidad de implementación. Hacer los primeros 5 esta semana genera resultado visible antes de que el resto esté listo.
+
+#
+
+Acción
+
+Impacto
+
+Esfuerzo
+
+1
+
+Cambiar headline del hero al nuevo posicionamiento
+
+Muy alto
+
+Bajo — solo copy
+
+2
+
+Mover testimonios antes de los precios
+
+Alto
+
+Bajo — reordenar
+
+3
+
+Añadir bifurcación '¿ya tienes invitación?' antes de paquetes
+
+Alto
+
+Medio — diseño
+
+4
+
+Renombrar planes con nueva arquitectura y precios
+
+Alto
+
+Bajo — copy + precio
+
+5
+
+Añadir nota 'sin app, funciona por WhatsApp' en S6
+
+Medio
+
+Bajo — copy
+
+6
+
+Añadir screenshots reales del sistema en S4
+
+Alto
+
+Medio — imágenes
+
+7
+
+Crear sección S5 (QR día del evento) antes de precios
+
+Alto
+
+Medio — diseño
+
+8
+
+Preescribir mensaje de WhatsApp en CTA final
+
+Medio
+
+Bajo — link
+
+9
+
+Conseguir 3 testimonios del sistema (no del diseño)
+
+Muy alto
+
+Medio — gestión
+
+10
+
+Añadir métricas reales en S2 (barra de prueba social)
+
+Medio
+
+Bajo — copy
+
+11
+
+CTA sticky en mobile desde S3
+
+Medio
+
+Medio — dev
+
+12
+
+Implementar filtrado interactivo de paquetes (S7)
+
+Alto
+
+Alto — dev
+
+
+
+
+
+
+
+
+
+Evento Clic — Estructura Web 2026
+
+
+
+Documento interno de estrategia · No compartir sin autorización
+
+
+
+
+

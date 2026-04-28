@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Very Vogue';
+  src: url('/very-vogue-text.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme inline {
+  --color-cream: #F5F1EC;
+  --color-cream-soft: #EEE7DF;
+  --color-cream-card: #FBF8F4;
+  --color-ink: #1A1614;
+  --color-ink-soft: #4A3F38;
+  --color-muted: #8B7E72;
+  --color-rule: #D9CFC3;
+  --color-rule-soft: #E6DED2;
+  --color-forest: #1F3A34;
+  --color-forest-ink: #E9E3D7;
+  --color-wine: #8B2E26;
+  --color-wine-ink: #FBE9E3;
+  --color-peach: #F3A876;
+  --color-blush: #F6DECB;
+  --color-gold: #E8C7A5;
+  --color-wa: #128C7E;
+  --color-wa-dark: #075E54;
+
+  --font-serif: 'Very Vogue', 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --font-sans: 'Montserrat', system-ui, -apple-system, 'Helvetica Neue', sans-serif;
+  --font-script: 'Caveat', 'Brush Script MT', cursive;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --shadow-paper: 0 1px 0 rgba(26, 22, 20, 0.04), 0 24px 48px -24px rgba(26, 22, 20, 0.18);
+  --shadow-card: 0 1px 2px rgba(26, 22, 20, 0.05), 0 12px 28px -14px rgba(26, 22, 20, 0.22);
+}
+
+:root {
+  /* Tus variables de color existentes... */
+
+  /* Supongamos que ya tienes estas definidas, si no, aquí hay valores aproximados de tu navbar */
+  --color-cream: #f8f6f1;
+  --color-ink: #1c1c1c;
+  --color-rule: #e0d9cf;
+  --color-wine: #6e2524;
+  /* Color de hover original */
+
+  /* NUEVOS COLORES TERRACOTA */
+  /* Este es el color base, extraído de image_1.png */
+  --color-terracotta: #8a3c2e;
+  /* Este es un color más claro y naranja para el hover */
+  --color-terracotta-light: #c6604c;
+}
+
+/* Definición de clases de Tailwind personalizadas si no las tienes configuradas */
+/* (Asegúrate de que tu configuración de Tailwind incluya estos colores si usas un archivo tailwind.config.js) */
+
+/* Si no usas un archivo config, estas clases de utilidad personalizadas funcionarán: */
+.bg-terracotta {
+  background-color: var(--color-terracotta);
+}
+
+.text-terracotta {
+  color: var(--color-terracotta);
+}
+
+.hover\:bg-terracotta-light:hover {
+  background-color: var(--color-terracotta-light);
+}
+
+/* Asegúrate de tener estas clases definidas para el texto */
+.text-cream {
+  color: var(--color-cream);
+}
+
+/* ── Base ────────────────────────────────────── */
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 0;
+}
+
+::selection {
+  background: var(--color-wine);
+  color: #FBE9E3;
+}
+
+/* ── Scroll-reveal system ────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 700ms ease, transform 700ms ease;
+}
+
+.reveal.in {
+  opacity: 1;
+  transform: none;
+}
+
+.reveal.d1 {
+  transition-delay: 80ms;
+}
+
+.reveal.d2 {
+  transition-delay: 160ms;
+}
+
+.reveal.d3 {
+  transition-delay: 240ms;
+}
+
+.reveal.d4 {
+  transition-delay: 320ms;
+}
