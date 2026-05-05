@@ -4,47 +4,64 @@ import { Icon } from './landing-ui';
 
 export function Nav() {
   const [scrolled, setScrolled] = useState(false);
+
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  // He movido las clases de Tailwind aquí para que sea más fácil de leer y modificar
-  const buttonBaseClasses = "inline-flex items-center gap-2.5 px-[22px] py-3.5 rounded-full font-medium text-sm tracking-wide transition-all duration-150 hover:-translate-y-px whitespace-nowrap";
-
-  // Aquí están los nuevos colores de terracota. Usamos clases que definiremos en el CSS.
-  const buttonColorClasses = "bg-terracotta text-cream hover:bg-terracotta-light";
-
   return (
-    <nav className={`sticky top-0 z-40 backdrop-blur-md backdrop-saturate-[180%] transition-[border-color] duration-200 ${scrolled ? 'border-b border-rule' : 'border-b border-transparent'}`}
-      style={{ background: 'color-mix(in srgb, var(--color-cream) 92%, transparent)' }}>
-      <div className="flex items-center justify-between px-10 py-[18px] max-w-[1400px] mx-auto gap-5 max-md:px-[22px] max-md:py-3.5">
-        {/* Logo */}
-        <a href="#top" className="font-sans font-semibold text-xl tracking-tight text-ink inline-flex items-baseline" aria-label="Evento Clic">
-          evento<span className="font-serif italic font-medium">clic</span><span className="text-wine">.</span>com
+    <nav
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${scrolled
+          ? 'bg-white/85 backdrop-blur-xl backdrop-saturate-150 border-b border-[#ce5a4e]/10 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.08)] py-3.5'
+          : 'bg-transparent border-b border-transparent py-6'
+        }`}
+    >
+      <div className="flex items-center justify-between px-10 max-w-[1400px] mx-auto gap-5 max-md:px-[22px]">
+
+        {/* Logo Modernizado con Punto Naranja */}
+        <a href="#top" className="font-sans font-semibold text-[22px] tracking-tight text-ink inline-flex items-baseline transition-transform hover:scale-105 origin-left" aria-label="Evento Clic">
+          evento<span className="font-serif italic font-medium">clic</span><span className="text-[#ffa364] drop-shadow-sm">.</span>com
         </a>
-        {/* Links */}
-        <div className="hidden md:flex gap-[34px] text-sm text-ink">
+
+        {/* Links con Efecto Hover Gradiente Naranja/Terracota */}
+        <div className="hidden md:flex gap-9 text-[14.5px] font-medium text-ink-soft">
           {[
             { href: '#como', label: 'Cómo funciona' },
             { href: '#paquetes', label: 'Paquetes' },
-            { href: '#invitaciones', label: 'Invitaciones' },
+            { href: '#invitaciones', label: 'Catálogo' },
             { href: '#faq', label: 'Preguntas' },
           ].map(l => (
-            <a key={l.href} href={l.href}
-              className="relative py-1.5 after:absolute after:left-0 after:right-0 after:bottom-0 after:h-px after:bg-ink after:scale-x-0 after:origin-left after:transition-transform after:duration-[240ms] hover:after:scale-x-100">
+            <a
+              key={l.href}
+              href={l.href}
+              className="group relative py-1.5 hover:text-ink transition-colors duration-300"
+            >
               {l.label}
+              {/* Línea animada: Crece de izquierda a derecha */}
+              <span className="absolute left-0 right-0 bottom-0 h-[2px] bg-gradient-to-r from-[#ce5a4e] to-[#ffa364] scale-x-0 origin-right transition-transform duration-300 ease-out group-hover:scale-x-100 group-hover:origin-left rounded-full" />
             </a>
           ))}
         </div>
-        {/* CTA - MODIFICADO AQUÍ */}
+
+        {/* CTA - Botón Premium con Flecha que cambia a Naranja */}
         <div className="flex gap-2.5 items-center">
-          <a className={`${buttonBaseClasses} ${buttonColorClasses}`}
-            href="#cta-final">
-            Organizar mis invitados <span className="inline-block transition-transform duration-200 group-hover:translate-x-0.5"><Icon.arrow size={14} /></span>
+          <a
+            className="group inline-flex items-center gap-2.5 px-6 py-3 rounded-full font-medium text-[14px] tracking-wide bg-[#ce5a4e] text-white shadow-[0_8px_20px_-6px_rgba(206,90,78,0.4)] hover:shadow-[0_12px_25px_-8px_rgba(206,90,78,0.5)] transition-all duration-300 hover:-translate-y-0.5 whitespace-nowrap overflow-hidden relative"
+            href="#cta-final"
+          >
+            {/* Fondo de hover ligeramente más vibrante */}
+            <div className="absolute inset-0 bg-gradient-to-r from-[#ce5a4e] to-[#c74c3e] opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+
+            <span className="relative z-10">Organizar mis invitados</span>
+
+            <span className="relative z-10 inline-block transition-all duration-300 group-hover:translate-x-1 text-white group-hover:text-[#ffa364]">
+              <Icon.arrow size={14} />
+            </span>
           </a>
         </div>
+
       </div>
     </nav>
   );

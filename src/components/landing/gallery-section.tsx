@@ -2,6 +2,7 @@
 import React, { useState } from 'react';
 import { Icon, useReveal } from './landing-ui';
 
+// DATOS ORIGINALES INTACTOS
 const GALLERY = [
   { id: 'siena', name: 'Siena', type: 'boda', style: 'Clásica floral', plan: 'Premium · Esencial', palette: ['#F5E6D8', '#8B2E26', '#2A4942'], accent: '#8B2E26' },
   { id: 'olivo', name: 'Olivo', type: 'boda', style: 'Botánica minimal', plan: 'Esencial · Premium', palette: ['#EFEAE0', '#1F3A34', '#C9A35C'], accent: '#1F3A34' },
@@ -14,10 +15,13 @@ const GALLERY = [
 ];
 
 const FILTERS = [
-  { id: 'todos', label: 'Todos' }, { id: 'boda', label: 'Bodas' },
-  { id: 'xv', label: 'XV años' }, { id: 'bautizo', label: 'Bautizos' },
+  { id: 'todos', label: 'Todos' },
+  { id: 'boda', label: 'Bodas' },
+  { id: 'xv', label: 'XV años' },
+  { id: 'bautizo', label: 'Bautizos' },
 ];
 
+// COMPONENTE VISUAL DE LA INVITACIÓN
 function InvitationPreview({ model }: { model: typeof GALLERY[0] }) {
   const [bg, primary, secondary] = model.palette;
   const dark = ['noche', 'aurora'].includes(model.id);
@@ -48,127 +52,157 @@ function InvitationPreview({ model }: { model: typeof GALLERY[0] }) {
   );
 }
 
+// SECCIÓN PRINCIPAL
 export function SGallery() {
   const ref = useReveal();
   const [filter, setFilter] = useState('todos');
   const [hovered, setHovered] = useState<string | null>(null);
+
   const visible = GALLERY.filter(m => filter === 'todos' || m.type === filter);
 
-  const colorTerracotta = 'var(--color-terracotta, #8a3c2e)';
-
   return (
-    <section id="invitaciones" className="py-[120px] max-md:py-[72px] bg-cream" ref={ref}>
-      <div className="max-w-[1400px] mx-auto px-10 max-md:px-[22px]">
-        <div className="grid gap-[18px] mb-14">
-          <span className="font-sans text-[11px] font-medium tracking-[0.22em] uppercase text-wine inline-flex items-center gap-2.5 reveal">
-            <span className="w-7 h-px bg-current inline-block" />Invitaciones
+    <section id="invitaciones" className="py-[140px] max-md:py-[80px] bg-[#fffcf9] relative overflow-hidden" ref={ref}>
+
+      {/* Neblinas decorativas de fondo */}
+      <div className="absolute top-0 right-[-10%] w-[40%] h-[40%] bg-[#ffa364] rounded-full mix-blend-multiply filter blur-[150px] opacity-[0.04] pointer-events-none" />
+
+      <div className="max-w-[1400px] mx-auto px-10 max-md:px-[22px] relative z-10">
+
+        {/* ENCABEZADO EDITORIAL */}
+        <div className="text-center mb-16 reveal">
+          <span className="font-sans text-[11px] font-medium tracking-[0.22em] uppercase text-[#ce5a4e] inline-flex items-center gap-3">
+            <span className="w-8 h-[2px] bg-[#ce5a4e]/30 inline-block rounded-full" />
+            Catálogo
+            <span className="w-8 h-[2px] bg-[#ce5a4e]/30 inline-block rounded-full" />
           </span>
-          <h2 className="font-serif font-normal text-[clamp(34px,4.4vw,64px)] leading-[1.02] tracking-tight text-balance reveal d1">
-            Modelos pensados para <span className="italic font-medium">bodas y XV años.</span>
+          <h2 className="font-serif font-normal text-[clamp(36px,4.4vw,64px)] leading-[1.05] tracking-tight text-ink mt-4 text-balance">
+            Modelos pensados para <span className="italic font-medium text-[#ce5a4e]">bodas y XV años.</span>
           </h2>
-          <p className="text-[18px] text-ink-soft max-w-[60ch] text-pretty reveal d2">
+          <p className="text-[19px] text-ink-soft max-w-[60ch] mx-auto mt-4 text-pretty">
             Cada diseño se personaliza con tus colores, textos y fotografías. Explora algunos de los modelos disponibles.
           </p>
         </div>
 
-        {/* Filters */}
-        <div className="reveal">
-          <div className="flex flex-wrap gap-2 mb-10 pb-[22px] border-b border-rule items-center justify-between">
-            <div className="flex gap-3 flex-wrap">
-              {FILTERS.map(f => {
-                const isActive = filter === f.id;
-                return (
-                  <button key={f.id} onClick={() => setFilter(f.id)}
-                    /* Quitamos clases de padding de tailwind y forzamos el diseño en style */
-                    className={`inline-flex items-center justify-center gap-2.5 rounded-full text-[11px] font-medium tracking-[0.18em] uppercase border cursor-pointer transition-all duration-300
-                      ${isActive ? 'shadow-md scale-105' : 'bg-transparent text-ink-soft border-rule hover:-translate-y-0.5 hover:shadow-sm'}`}
-                    style={{
-                      padding: '12px 28px', /* <-- Padding forzado y asegurado */
-                      ...(isActive ? { backgroundColor: colorTerracotta, borderColor: colorTerracotta, color: '#fff' } : {})
-                    }}
-                  >
-                    {/* Centrado óptico: compensamos el tracking-[0.18em] añadiendo padding a la izquierda */}
-                    <span style={{ paddingLeft: '0.18em' }}>{f.label}</span>
-                    <span className={isActive ? "opacity-80 font-normal" : "opacity-60 font-normal"}>
-                      {f.id === 'todos' ? GALLERY.length : GALLERY.filter(m => m.type === f.id).length}
-                    </span>
-                  </button>
-                )
-              })}
-            </div>
-            <div className="font-mono text-[10px] tracking-[0.12em] uppercase text-muted">
-              {visible.length} modelo{visible.length === 1 ? '' : 's'} · se personalizan a tu gusto
-            </div>
+        {/* FILTROS (Limpios y Modernos sin CSS inline hackeado) */}
+        <div className="reveal flex flex-col items-center mb-16">
+          <div className="flex flex-wrap justify-center gap-3">
+            {FILTERS.map(f => {
+              const isActive = filter === f.id;
+              const count = f.id === 'todos' ? GALLERY.length : GALLERY.filter(m => m.type === f.id).length;
+
+              return (
+                <button
+                  key={f.id}
+                  onClick={() => setFilter(f.id)}
+                  className={`inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full text-[12px] font-sans font-semibold tracking-[0.15em] uppercase transition-all duration-300 outline-none
+                    ${isActive
+                      ? 'bg-[#ce5a4e] text-white shadow-[0_8px_20px_-6px_rgba(206,90,78,0.5)] scale-105'
+                      : 'bg-white text-ink-soft border border-[#ce5a4e]/20 hover:border-[#ce5a4e]/50 hover:text-ink hover:-translate-y-0.5 shadow-sm'}`}
+                >
+                  <span>{f.label}</span>
+                  <span className={`px-1.5 py-0.5 rounded-full text-[10px] leading-none ${isActive ? 'bg-white/20' : 'bg-rule-soft'}`}>
+                    {count}
+                  </span>
+                </button>
+              )
+            })}
           </div>
         </div>
 
-        {/* Grid */}
+        {/* CUADRÍCULA DE TARJETAS (Efecto Awwwards Hover) */}
         <div className="reveal min-h-[400px]">
-          <div className="grid grid-cols-4 gap-7 max-[1100px]:grid-cols-3 max-[820px]:grid-cols-2 max-[520px]:grid-cols-1">
+          <div className="grid grid-cols-4 gap-10 max-[1100px]:grid-cols-3 max-[820px]:grid-cols-2 max-[520px]:grid-cols-1">
             {visible.map((m, i) => (
               <div
                 key={`${filter}-${m.id}`}
-                className="cursor-pointer"
-                onMouseEnter={() => setHovered(m.id)} onMouseLeave={() => setHovered(null)}
-                style={{ animation: 'cardGlide 700ms cubic-bezier(0.16, 1, 0.3, 1) both', animationDelay: `${i * 80}ms` }}>
-                <div className="relative aspect-[9/14] rounded-lg border border-rule overflow-hidden transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
-                  style={{
-                    background: m.palette[0],
-                    transform: hovered === m.id ? 'translateY(-8px) scale(1.02)' : 'none',
-                    boxShadow: hovered === m.id ? '0 24px 48px -12px rgba(26,22,20,0.25)' : '0 2px 8px rgba(26,22,20,0.04)'
-                  }}>
+                className="group cursor-pointer flex flex-col"
+                onMouseEnter={() => setHovered(m.id)}
+                onMouseLeave={() => setHovered(null)}
+                style={{ animation: 'cardGlide 700ms cubic-bezier(0.22, 1, 0.36, 1) both', animationDelay: `${i * 80}ms` }}
+              >
+
+                {/* Contenedor de Imagen de Invitación */}
+                <div className={`relative aspect-[9/14] rounded-[2rem] overflow-hidden shadow-[0_15px_30px_-10px_rgba(0,0,0,0.06)] transition-all duration-[600ms] ease-[cubic-bezier(0.22,1,0.36,1)]
+                  ${hovered === m.id ? 'shadow-[0_30px_60px_-15px_rgba(206,90,78,0.25)] -translate-y-2' : ''}`}
+                >
                   <InvitationPreview model={m} />
 
-                  {/* Overlay de hover */}
-                  <div className="absolute inset-0 flex items-center justify-center transition-all duration-400 backdrop-blur-[2px]"
-                    style={{ background: 'rgba(26,22,20,0.3)', opacity: hovered === m.id ? 1 : 0 }}>
-                    <span className="inline-flex items-center gap-2.5 px-[22px] py-3.5 rounded-full font-medium text-sm transition-all duration-300"
-                      style={{ border: '1px solid rgba(255,255,255,0.7)', color: '#fff', transform: hovered === m.id ? 'translateY(0)' : 'translateY(15px)' }}>
+                  {/* Glassmorphism Overlay de hover */}
+                  <div className={`absolute inset-0 bg-black/40 backdrop-blur-[2px] flex items-center justify-center transition-all duration-500
+                    ${hovered === m.id ? 'opacity-100 visible' : 'opacity-0 invisible'}`}>
+
+                    <span className={`bg-white text-[#ce5a4e] px-6 py-3.5 rounded-full font-medium text-[14px] flex items-center gap-2.5 shadow-xl transition-transform duration-500
+                      ${hovered === m.id ? 'translate-y-0 scale-100' : 'translate-y-8 scale-95'}`}>
                       Ver demo <Icon.arrow size={14} />
                     </span>
+
                   </div>
                 </div>
 
-                <div className="mt-4 flex justify-between items-baseline gap-2.5 px-1">
-                  <div>
-                    <div className="font-serif text-[22px] tracking-tight leading-[1.1]">{m.name}</div>
-                    <div className="mt-1 font-mono text-[10px] tracking-[0.12em] uppercase text-muted">{m.style}</div>
+                {/* Metadatos de la Invitación */}
+                <div className="mt-6 px-2">
+                  <div className="flex justify-between items-start gap-4">
+                    <div>
+                      <h3 className="font-serif text-[24px] tracking-tight leading-[1.1] text-ink group-hover:text-[#ce5a4e] transition-colors duration-300">
+                        {m.name}
+                      </h3>
+                      <div className="mt-2 font-mono text-[10px] tracking-[0.15em] uppercase text-ink-soft">
+                        {m.style}
+                      </div>
+                    </div>
+
+                    {/* Burbujas de Paleta de Color */}
+                    <div className="flex gap-1.5 mt-1">
+                      {m.palette.map((c, j) => (
+                        <span key={j} className="w-4 h-4 rounded-full shadow-sm" style={{ background: c, border: '2px solid white' }} />
+                      ))}
+                    </div>
                   </div>
-                  <div className="flex gap-1">
-                    {m.palette.map((c, j) => (
-                      <span key={j} className="w-3.5 h-3.5 rounded-full shadow-sm" style={{ background: c, border: '1px solid rgba(255,255,255,0.3)' }} />
-                    ))}
+
+                  <div className="mt-4 pt-4 border-t border-[#ce5a4e]/10 font-sans font-bold text-[11px] tracking-[0.18em] uppercase text-[#ce5a4e]">
+                    ✷ Disponible en {m.plan}
                   </div>
                 </div>
-                <div className="mt-2.5 px-1 font-mono text-[10px] tracking-[0.12em] uppercase transition-colors"
-                  style={{ color: colorTerracotta }}>
-                  ✷ {m.plan}
-                </div>
+
               </div>
             ))}
           </div>
         </div>
 
-        {/* CTA strip */}
-        <div className="reveal mt-[72px] p-9 px-10 rounded-2xl border border-rule bg-cream-card flex justify-between items-center gap-7 flex-wrap shadow-sm">
-          <div>
-            <div className="font-mono text-[10px] tracking-[0.12em] uppercase mb-2" style={{ color: colorTerracotta }}>¿NO ENCUENTRAS LO QUE BUSCAS?</div>
-            <div className="font-serif text-[26px] tracking-tight max-w-[42ch] leading-[1.2]">
-              Con el paquete <span className="italic font-medium">Elite</span> diseñamos una invitación exclusiva para tu evento — desde cero.
+        {/* CTA INFERIOR (Banner Premium Dark) */}
+        <div className="reveal mt-[120px]">
+          <div className="relative overflow-hidden p-12 max-md:p-8 rounded-[2.5rem] bg-[#161616] text-white flex justify-between items-center max-md:flex-col max-md:text-center gap-10 shadow-[0_30px_60px_-15px_rgba(0,0,0,0.4)] group">
+
+            <div className="absolute inset-0 bg-gradient-to-br from-[#ce5a4e]/20 to-[#ffa364]/10 pointer-events-none opacity-50 mix-blend-overlay" />
+
+            <div className="relative z-10 flex-1">
+              <div className="font-sans text-[11px] font-bold tracking-[0.2em] uppercase text-[#ffa364] mb-4">
+                ¿No encuentras lo que buscas?
+              </div>
+              <h3 className="font-serif text-[clamp(28px,3vw,36px)] tracking-tight max-w-[46ch] leading-[1.2]">
+                Con el paquete <span className="italic font-medium text-[#ffa364]">Elite</span> diseñamos una invitación exclusiva para tu evento — totalmente desde cero.
+              </h3>
             </div>
+
+            <a
+              href="#paquetes"
+              className="relative z-10 shrink-0 inline-flex items-center gap-2.5 px-8 py-4 rounded-full font-medium text-[15px] tracking-wide bg-gradient-to-r from-[#ce5a4e] to-[#ffa364] text-white transition-all duration-300 shadow-[0_10px_25px_-5px_rgba(206,90,78,0.5)] hover:shadow-[0_15px_30px_-5px_rgba(206,90,78,0.6)] hover:-translate-y-1 whitespace-nowrap"
+            >
+              Ver paquete Elite
+              <span className="inline-block transition-transform duration-300 group-hover:translate-x-1.5">
+                <Icon.arrow size={15} />
+              </span>
+            </a>
+
           </div>
-          <a className="inline-flex items-center gap-2.5 px-[24px] py-4 rounded-full font-medium text-sm tracking-wide transition-all duration-150 hover:-translate-y-px shadow-sm hover:shadow-md whitespace-nowrap shrink-0"
-            href="#paquetes"
-            style={{ backgroundColor: colorTerracotta, color: '#fff' }}>
-            Ver paquete Elite <span className="inline-block transition-transform duration-200"><Icon.arrow size={14} /></span>
-          </a>
         </div>
+
       </div>
 
       <style>{`
         @keyframes cardGlide { 
-          from { opacity: 0; transform: translateY(35px); } 
-          to { opacity: 1; transform: translateY(0); } 
+          from { opacity: 0; transform: translateY(40px) scale(0.98); } 
+          to { opacity: 1; transform: translateY(0) scale(1); } 
         }
       `}</style>
     </section>
